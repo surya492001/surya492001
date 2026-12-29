@@ -58,16 +58,6 @@ Built an n8n workflow that researches and writes LinkedIn, X, and Instagram post
 
 `n8n` `OpenRouter` `Supabase` `Render` `Telegram` `Buffer API`
 
-### 🧠 Company Knowledge AI - RAG Assistant for Internal Documents
-
-<div align="justify">
-
-Built an AI-powered knowledge assistant that answers questions from company documents (JSON, XML, PDF) in Google Drive with source citations. Combined semantic and keyword search with Cross-Encoder reranking over a Pinecone vector database, added exact lookups for factual questions, and extended it into a LangChain agent with six custom tools for summarization, document generation, data analysis, quality rating, and visualization in a Streamlit app.
-
-</div>
-
-`Python` `LangChain` `RAG` `Pinecone` `Sentence Transformers` `OpenRouter` `Streamlit` `Google Drive API`
-
 ### 🤖 BankOps AI - AI Agent for Banking Operations
 
 <div align="justify">
@@ -77,6 +67,16 @@ Built an AI-powered operations agent using LangGraph, FastAPI, PostgreSQL, and L
 </div>
 
 `LangGraph` `FastAPI` `PostgreSQL` `ChromaDB` `RAG` `Streamlit` `Python`
+
+### 🧠 Company Knowledge AI - RAG Assistant for Internal Documents
+
+<div align="justify">
+
+Built an AI-powered knowledge assistant that answers questions from company documents (JSON, XML, PDF) in Google Drive with source citations. Combined semantic and keyword search with Cross-Encoder reranking over a Pinecone vector database, added exact lookups for factual questions, and extended it into a LangChain agent with six custom tools for summarization, document generation, data analysis, quality rating, and visualization in a Streamlit app.
+
+</div>
+
+`Python` `LangChain` `RAG` `Pinecone` `Sentence Transformers` `OpenRouter` `Streamlit` `Google Drive API`
 
 ### 🛒 StickyBytes - Full-Stack E-Commerce Application
 
