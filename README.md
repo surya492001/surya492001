@@ -49,43 +49,76 @@
 ## 🔨 Key Projects
 
 ### ⚙️ AI Social Media Automation - n8n Workflow
+
+<div align="justify">
+
 Built an n8n workflow that researches and writes LinkedIn, X, and Instagram posts every morning using an LLM with web search, sends each draft to Telegram for approval, and saves approved posts as drafts in Buffer. Self-hosted n8n on Render with a Supabase PostgreSQL database, scheduled wake-up calls, and a separate workflow that sends error alerts to Telegram.
+
+</div>
 
 `n8n` `OpenRouter` `Supabase` `Render` `Telegram` `Buffer API`
 
 ### 🧠 Company Knowledge AI - RAG Assistant for Internal Documents
+
+<div align="justify">
+
 Built an AI-powered knowledge assistant that answers questions from company documents (JSON, XML, PDF) in Google Drive with source citations. Combined semantic and keyword search with Cross-Encoder reranking over a Pinecone vector database, added exact lookups for factual questions, and extended it into a LangChain agent with six custom tools for summarization, document generation, data analysis, quality rating, and visualization in a Streamlit app.
+
+</div>
 
 `Python` `LangChain` `RAG` `Pinecone` `Sentence Transformers` `OpenRouter` `Streamlit` `Google Drive API`
 
 ### 🤖 BankOps AI - AI Agent for Banking Operations
+
+<div align="justify">
+
 Built an AI-powered operations agent using LangGraph, FastAPI, PostgreSQL, and LLM tool calling to investigate banking incidents, check SLA breaches, retrieve application information, and provide evidence-backed recommendations. Implemented RAG-based SOP retrieval with Chroma and developed a Streamlit operations dashboard with audit trails and escalation capabilities.
+
+</div>
 
 `LangGraph` `FastAPI` `PostgreSQL` `ChromaDB` `RAG` `Streamlit` `Python`
 
 ### 🛒 StickyBytes - Full-Stack E-Commerce Application
 
+<div align="justify">
+
 Developed a full-stack sticker e-commerce application using React, Spring Boot, and MySQL, enabling users to browse products, add stickers to a shopping cart, and complete secure payments through Stripe Checkout. Built a responsive user interface using Vite and Tailwind CSS, integrated REST APIs for frontend-backend communication, implemented user login and logout functionality, and used Docker to run the MySQL database.
+
+</div>
 
 `React` `Spring Boot` `Java` `MySQL` `Docker` `Stripe` `Tailwind CSS` `Vite` `REST API`
 
 
 ### 📊 Workflow Analytics - SLA Compliance in Banking Operations
+
+<div align="justify">
+
 Analyzed multi-stage banking workflows (Budget Requests, Credit Approvals, Vendor Onboarding) for SLA compliance and TAT. Ran process mining to pinpoint bottlenecks at Functional Head & TMAC Reviewer stages. Generated synthetic data (SDV PARSynthesizer), built a Decision Tree for SLA violation prediction, and delivered a Power BI dashboard.
+
+</div>
 
 `Power BI` `Python` `ML · Decision Tree` `SQL`
 
 ---
 
 ### 🧩 Customer 360° Dashboard - Microsoft Fabric E-Commerce Project
+
+<div align="justify">
+
 Unified scattered customer data (CRM, orders, payments, support tickets, web activity) into a single Customer 360° view using Microsoft Fabric's Medallion Architecture. Built Data Pipelines to ingest raw data into a Lakehouse, transformed it through Bronze → Silver → Gold layers with PySpark, and delivered a Power BI dashboard tracking customer lifecycle, retention, and high-value customer identification. 
+
+</div>
 
 `Microsoft Fabric` `PySpark` `Lakehouse`  `ADLS`  `Data Pipelines` `Power BI`
 
 ---
 ### 🏗️ Retail Data Quality & Profitability Insights - Microsoft Fabric (Medallion Architecture)
 
+<div align="justify">
+
 Built an end-to-end data engineering pipeline integrating messy multi-source retail data (Orders, Inventory, Returns) using Medallion Architecture (Bronze → Silver → Gold) in Microsoft Fabric. Cleaned and normalized inconsistent raw inputs (string cleaning, date parsing, null handling, deduplication, type casting) with PySpark, then derived business KPIs  return rates, unique buyers, average order value, and net profit — through hashing, joins, and aggregations. Delivered enriched Gold Delta tables powering an executive Power BI dashboard for stock and profitability monitoring.
+
+</div>
 
 `Microsoft Fabric` `PySpark` `Medallion Architecture` `Power BI` `Data Cleaning`
 
@@ -93,26 +126,46 @@ Built an end-to-end data engineering pipeline integrating messy multi-source ret
 
 
 ### 🏏 IPL Performance Dashboard (Power BI)
+
+<div align="justify">
+
 Interactive dashboard analyzing IPL team & player performance across multiple integrated datasets. Applied DAX measures to track batting, bowling, and win trends. Used visual storytelling for player consistency insights.
+
+</div>
 
 `Power BI` `DAX` `Data Modelling`
 
 ---
 
 ### 🌐 PICS Attestation Services Web App
+
+<div align="justify">
+
 Role-based dashboard web app for business performance monitoring. KPI graphs, automated staff attendance tracking via secure logins, and a website insights module for user traffic analysis.
+
+</div>
 
 `Javascript` `Dashboard` `SQL` `Excel` 
 
 ---
 ### 🛍️ Nivara Living E-Commerce Web App
+
+<div align="justify">
+
 Full-stack shopping web app for hotel accessories (bedsheets, pillows, linen essentials). Cart management, checkout with delivery details, UPI payments, and WhatsApp-based order placement for flexible, accessible ordering.
+
+</div>
 
 `JavaScript` `E-Commerce` `UPI Integration` `WhatsApp API`
 
 ---
 ### 🫀 Heart Disease Prediction - Research Publication
+
+<div align="justify">
+
 Published: *"Probability of Heart Disease using various ML Algorithms"* — 2023 International Conference on Advanced Computing Technologies and Applications (ICACTA), Mumbai.
+
+</div>
 
 `Python` `ML Algorithms` `Research`
 
