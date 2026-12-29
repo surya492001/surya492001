@@ -37,10 +37,26 @@
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![Pinecone](https://img.shields.io/badge/Pinecone-0B5FFF?style=flat-square)
+![OpenRouter](https://img.shields.io/badge/OpenRouter-6467F2?style=flat-square)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![Render](https://img.shields.io/badge/Render-4B5563?style=flat-square&logo=render&logoColor=white)
 
 ---
 
 ## 🔨 Key Projects
+
+### ⚙️ AI Social Media Automation - n8n Workflow
+Built an n8n workflow that researches and writes LinkedIn, X, and Instagram posts every morning using an LLM with web search, sends each draft to Telegram for approval, and saves approved posts as drafts in Buffer. Self-hosted n8n on Render with a Supabase PostgreSQL database, scheduled wake-up calls, and a separate workflow that sends error alerts to Telegram.
+
+`n8n` `OpenRouter` `Supabase` `Render` `Telegram` `Buffer API`
+
+### 🧠 Company Knowledge AI - RAG Assistant for Internal Documents
+Built an AI-powered knowledge assistant that answers questions from company documents (JSON, XML, PDF) in Google Drive with source citations. Combined semantic and keyword search with Cross-Encoder reranking over a Pinecone vector database, added exact lookups for factual questions, and extended it into a LangChain agent with six custom tools for summarization, document generation, data analysis, quality rating, and visualization in a Streamlit app.
+
+`Python` `LangChain` `RAG` `Pinecone` `Sentence Transformers` `OpenRouter` `Streamlit` `Google Drive API`
 
 ### 🤖 BankOps AI - AI Agent for Banking Operations
 Built an AI-powered operations agent using LangGraph, FastAPI, PostgreSQL, and LLM tool calling to investigate banking incidents, check SLA breaches, retrieve application information, and provide evidence-backed recommendations. Implemented RAG-based SOP retrieval with Chroma and developed a Streamlit operations dashboard with audit trails and escalation capabilities.
